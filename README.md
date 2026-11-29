@@ -218,14 +218,14 @@ limite = 5
 
 while tentativas < limite:
     senha = input("Digite sua senha: ")
-
-    if senha == "SenhaForte!2026":
+    
+  if senha == "SenhaForte!2026":
         print("Autenticação realizada.")
         break
-
-    tentativas += 1
+        
+  tentativas += 1
     print("Credenciais inválidas.")
-
+    
 if tentativas == limite:
     print("Limite de tentativas atingido.")
 
@@ -283,11 +283,17 @@ Como adaptação à infraestrutura disponível, o projeto foi desenvolvido por m
 Conclui-se que a segurança dos sistemas depende não apenas de ferramentas tecnológicas, mas também de boas práticas, monitoramento contínuo e conscientização dos usuários.
 
 16. REFERÊNCIAS
-Kali Linux. Documentação oficial. https://www.kali.org/docs/
-Medusa. Repositório oficial. https://github.com/jmk-foofus/medusa
-DVWA. Repositório oficial. https://github.com/digininja/DVWA
-Microsoft Learn. Documentação sobre SMB. https://learn.microsoft.com/en-us/windows-server/storage/file-server/file-server-smb-overview
-OWASP. Authentication Cheat Sheet. https://cheatsheetseries.owasp.org/cheatsheets/Authentication_Cheat_Sheet.html
-GitHub Docs. Documentação oficial. https://docs.github.com/
+Kali Linux.
+Documentação oficial. https://www.kali.org/docs/
+Medusa.
+Repositório oficial. https://github.com/jmk-foofus/medusa
+DVWA.
+Repositório oficial. https://github.com/digininja/DVWA
+Microsoft Learn.
+Documentação sobre SMB. https://learn.microsoft.com/en-us/windows-server/storage/file-server/file-server-smb-overview
+OWASP.
+Authentication Cheat Sheet. https://cheatsheetseries.owasp.org/cheatsheets/Authentication_Cheat_Sheet.html
+GitHub Docs.
+Documentação oficial. https://docs.github.com/
 
 Observação metodológica: Este projeto apresenta um estudo documental e conceitual. Os cenários descritos são análises educacionais, não resultados de ataques efetivamente executados.
