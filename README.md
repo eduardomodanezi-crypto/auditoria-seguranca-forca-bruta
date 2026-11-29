@@ -20,15 +20,17 @@ O trabalho possui caráter educacional e documental, com foco na compreensão da
 Compreender o funcionamento dos ataques de força bruta em diferentes serviços e estudar ferramentas utilizadas em auditorias de segurança, identificando vulnerabilidades e propondo medidas de proteção.
 
 2.2 Objetivos específicos
-Compreender o conceito de ataques de força bruta.
-Conhecer as funcionalidades do Kali Linux.
-Estudar a ferramenta Medusa e suas aplicações em auditorias de segurança.
-Analisar os riscos relacionados à autenticação FTP.
-Compreender vulnerabilidades em formulários de autenticação web.
-Estudar os riscos associados ao protocolo SMB.
-Entender o funcionamento de wordlists.
-Identificar métodos de prevenção contra ataques de autenticação.
-Desenvolver documentação técnica utilizando Markdown e GitHub.
+
+ - Compreender o conceito de ataques de força bruta.
+ - Conhecer as funcionalidades do Kali Linux.
+ - Estudar a ferramenta Medusa e suas aplicações em auditorias de segurança.
+ - Analisar os riscos relacionados à autenticação FTP.
+ - Compreender vulnerabilidades em formulários de autenticação web.
+ - Estudar os riscos associados ao protocolo SMB.
+ - Entender o funcionamento de wordlists.
+ - Identificar métodos de prevenção contra ataques de autenticação.
+ - Desenvolver documentação técnica utilizando Markdown e GitHub.
+
 3. METODOLOGIA
 
 O desenvolvimento deste trabalho foi realizado por meio de pesquisa documental e estudo conceitual de segurança da informação.
@@ -47,11 +49,12 @@ Nesse processo, diferentes combinações de senhas são testadas até que uma co
 
 A eficiência desse tipo de ataque pode estar relacionada a fatores como:
 
-Complexidade da senha.
-Quantidade de combinações possíveis.
-Capacidade de processamento.
-Existência de mecanismos de bloqueio.
-Limitação de tentativas de autenticação.
+ - Complexidade da senha.
+ - Quantidade de combinações possíveis.
+ - Capacidade de processamento.
+ - Existência de mecanismos de bloqueio.
+ - Limitação de tentativas de autenticação.
+   
 4.1 Ataque de dicionário
 
 O ataque de dicionário utiliza uma lista previamente preparada de possíveis senhas.
@@ -80,11 +83,11 @@ A distribuição disponibiliza diversas ferramentas utilizadas por profissionais
 
 Entre suas principais características estão:
 
-Ambiente voltado para testes de segurança.
-Ferramentas de análise de redes.
-Recursos para auditoria de autenticação.
-Ferramentas de análise de vulnerabilidades.
-Recursos para investigação e diagnóstico de segurança.
+ - Ambiente voltado para testes de segurança.
+ - Ferramentas de análise de redes.
+ - Recursos para auditoria de autenticação.
+ - Ferramentas de análise de vulnerabilidades.
+ - Recursos para investigação e diagnóstico de segurança.
 
 O Kali Linux é amplamente utilizado em ambientes educacionais e profissionais, devendo ser empregado somente em sistemas próprios ou com autorização explícita.
 
@@ -96,10 +99,10 @@ Sua arquitetura permite trabalhar com diferentes protocolos de autenticação, c
 
 Entre os serviços associados à ferramenta estão:
 
-FTP.
-SMB.
-SSH.
-HTTP.
+ - FTP.
+ - SMB.
+ - SSH.
+ - HTTP.
 
 O Medusa permite que profissionais de segurança avaliem se os mecanismos de autenticação estão adequadamente protegidos.
 
@@ -116,11 +119,13 @@ O FTP (File Transfer Protocol) é um protocolo utilizado para transferência de 
 Um dos riscos relacionados ao FTP é a utilização de credenciais fracas ou configurações inadequadas de autenticação.
 
 7.1 Possíveis vulnerabilidades
-Senhas simples ou previsíveis.
-Ausência de limitação de tentativas.
-Contas sem necessidade de utilização.
-Falta de monitoramento de autenticação.
-Utilização de FTP sem criptografia.
+
+ - Senhas simples ou previsíveis.
+ - Ausência de limitação de tentativas.
+ - Contas sem necessidade de utilização.
+ - Falta de monitoramento de autenticação.
+ - Utilização de FTP sem criptografia.
+   
 7.2 Riscos identificados
 
 Caso um serviço FTP esteja configurado inadequadamente, um invasor poderá tentar descobrir credenciais válidas e obter acesso não autorizado aos arquivos disponíveis.
@@ -128,12 +133,14 @@ Caso um serviço FTP esteja configurado inadequadamente, um invasor poderá tent
 Além disso, o FTP tradicional não protege adequadamente as credenciais durante a transmissão.
 
 7.3 Recomendações de segurança
-Substituir FTP tradicional por SFTP ou FTPS, conforme a necessidade.
-Utilizar senhas fortes.
-Restringir o acesso por endereço de rede.
-Desabilitar contas desnecessárias.
-Monitorar tentativas de autenticação.
-Implementar políticas de bloqueio.
+
+ - Substituir FTP tradicional por SFTP ou FTPS, conforme a necessidade.
+ - Utilizar senhas fortes.
+ - Restringir o acesso por endereço de rede.
+ - Desabilitar contas desnecessárias.
+ - Monitorar tentativas de autenticação.
+ - Implementar políticas de bloqueio.
+
 8. ANÁLISE DO CENÁRIO WEB – DVWA
 
 O DVWA (Damn Vulnerable Web Application) é uma aplicação web desenvolvida para fins educacionais, permitindo estudar vulnerabilidades comuns em sistemas web.
@@ -147,18 +154,22 @@ Formulários de autenticação podem ser alvos de tentativas automatizadas de de
 Quando não existem mecanismos adequados de proteção, um sistema pode permitir diversas tentativas de autenticação sem restrições.
 
 8.2 Principais riscos
-Ausência de limitação de tentativas.
-Senhas fracas.
-Falta de autenticação multifator.
-Mensagens de erro que revelam informações excessivas.
-Ausência de monitoramento.
+
+ - Ausência de limitação de tentativas.
+ - Senhas fracas.
+ - Falta de autenticação multifator.
+ - Mensagens de erro que revelam informações excessivas.
+ - Ausência de monitoramento.
+   
 8.3 Medidas de prevenção
-Implementar limitação de tentativas.
-Utilizar autenticação multifator.
-Aplicar políticas de senhas fortes.
-Monitorar atividades suspeitas.
-Implementar mecanismos de proteção contra automação.
-Utilizar armazenamento seguro de senhas com algoritmos apropriados de hash e salt.
+
+ - Implementar limitação de tentativas.
+ - Utilizar autenticação multifator.
+ - Aplicar políticas de senhas fortes.
+ - Monitorar atividades suspeitas.
+ - Implementar mecanismos de proteção contra automação.
+ - Utilizar armazenamento seguro de senhas com algoritmos apropriados de hash e salt.
+   
 9. ANÁLISE DO CENÁRIO SMB
 
 O SMB (Server Message Block) é um protocolo utilizado para compartilhamento de arquivos, impressoras e outros recursos em redes.
@@ -166,12 +177,14 @@ O SMB (Server Message Block) é um protocolo utilizado para compartilhamento de 
 Esse protocolo é bastante utilizado em ambientes corporativos, principalmente em redes que utilizam sistemas Windows.
 
 9.1 Possíveis vulnerabilidades
-Senhas fracas.
-Contas sem utilização.
-Permissões excessivas.
-Compartilhamentos expostos.
-Falta de monitoramento.
-Configurações inadequadas de autenticação.
+
+ - Senhas fracas.
+ - Contas sem utilização.
+ - Permissões excessivas.
+ - Compartilhamentos expostos.
+ - Falta de monitoramento.
+ - Configurações inadequadas de autenticação.
+   
 9.2 Riscos do Password Spraying
 
 O password spraying representa um risco para ambientes que possuem diversas contas de usuários.
@@ -179,13 +192,15 @@ O password spraying representa um risco para ambientes que possuem diversas cont
 Ao utilizar uma senha comum em diferentes contas, tentativas de acesso indevido podem ocorrer sem necessariamente provocar bloqueios imediatos.
 
 9.3 Recomendações de segurança
-Utilizar senhas individuais e fortes.
-Implementar autenticação multifator quando disponível.
-Monitorar tentativas de autenticação.
-Restringir permissões de compartilhamento.
-Desabilitar contas inativas.
-Manter os sistemas atualizados.
-Evitar exposição desnecessária do serviço SMB.
+
+ - Utilizar senhas individuais e fortes.
+ - Implementar autenticação multifator quando disponível.
+ - Monitorar tentativas de autenticação.
+ - Restringir permissões de compartilhamento.
+ - Desabilitar contas inativas.
+ - Manter os sistemas atualizados.
+ - Evitar exposição desnecessária do serviço SMB.
+   
 10. WORDLISTS
 
 Wordlists são arquivos que armazenam listas de palavras ou combinações utilizadas em atividades de auditoria de senhas.
@@ -194,11 +209,11 @@ Esses arquivos são utilizados em testes controlados para avaliar se as polític
 
 Exemplo didático de uma pequena wordlist:
 
-senha123
-admin123
-empresa2026
-teste123
-usuario123
+ - senha123
+ - admin123
+ - empresa2026
+ - teste123
+ - usuario123
 
 
 
