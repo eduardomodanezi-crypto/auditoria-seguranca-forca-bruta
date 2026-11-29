@@ -194,12 +194,12 @@ Esses arquivos são utilizados em testes controlados para avaliar se as polític
 
 Exemplo didático de uma pequena wordlist:
 
-text
 senha123
 admin123
 empresa2026
 teste123
 usuario123
+
 
 
 O exemplo demonstra como senhas previsíveis podem representar riscos à segurança.
@@ -211,23 +211,8 @@ Uma organização deve evitar a utilização de senhas comuns, sequências numé
 Uma das maneiras de prevenir ataques de força bruta é estabelecer um limite de tentativas de autenticação.
 
 Exemplo conceitual em Python:
+<img width="1044" height="602" alt="image" src="https://github.com/user-attachments/assets/90d9dd6f-2065-4b58-a5e4-0232960aefbc" />
 
-python
-tentativas = 0
-limite = 5
-
-while tentativas < limite:
-    senha = input("Digite sua senha: ")
-    
-  if senha == "SenhaForte!2026":
-        print("Autenticação realizada.")
-        break
-        
-  tentativas += 1
-    print("Credenciais inválidas.")
-    
-if tentativas == limite:
-    print("Limite de tentativas atingido.")
 
 
 Esse exemplo é meramente didático e demonstra a lógica de limitação de tentativas. Não representa um sistema de autenticação pronto para produção, pois utiliza senha fixa e não implementa controles reais de segurança.
@@ -253,10 +238,8 @@ Atualizações: manter sistemas e serviços atualizados para corrigir vulnerabil
 Controle de permissões: conceder somente os acessos necessários para cada usuário.
 
 13. COMPARAÇÃO DOS CENÁRIOS
-Cenário	Principal risco	Medida de proteção
-FTP	Credenciais fracas e transmissão sem criptografia	SFTP/FTPS e senhas fortes
-Web/DVWA	Tentativas repetidas de login	Limitação de tentativas e MFA
-SMB	Acesso indevido a contas e compartilhamentos	Controle de acesso e monitoramento
+<img width="1252" height="498" alt="image" src="https://github.com/user-attachments/assets/ebfe2835-5f3d-475d-bb59-a99c526aa307" />
+
 
 A comparação demonstra que, apesar das diferenças entre os serviços, todos dependem de mecanismos de autenticação adequadamente configurados.
 
@@ -283,16 +266,22 @@ Como adaptação à infraestrutura disponível, o projeto foi desenvolvido por m
 Conclui-se que a segurança dos sistemas depende não apenas de ferramentas tecnológicas, mas também de boas práticas, monitoramento contínuo e conscientização dos usuários.
 
 16. REFERÊNCIAS
+    
 Kali Linux.
 Documentação oficial. https://www.kali.org/docs/
+
 Medusa.
 Repositório oficial. https://github.com/jmk-foofus/medusa
+
 DVWA.
 Repositório oficial. https://github.com/digininja/DVWA
+
 Microsoft Learn.
 Documentação sobre SMB. https://learn.microsoft.com/en-us/windows-server/storage/file-server/file-server-smb-overview
+
 OWASP.
 Authentication Cheat Sheet. https://cheatsheetseries.owasp.org/cheatsheets/Authentication_Cheat_Sheet.html
+
 GitHub Docs.
 Documentação oficial. https://docs.github.com/
 
